@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-70-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-71-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -34,6 +34,7 @@
 | 130 | [Surrounded Regions](Medium/0130-surrounded-regions/) | `Medium` | [`Java`](Medium/0130-surrounded-regions/surrounded-regions.java) |
 | 134 | [Gas Station](Medium/0134-gas-station/) | `Medium` | [`Java`](Medium/0134-gas-station/gas-station.java) |
 | 179 | [Largest Number](Medium/0179-largest-number/) | `Medium` | [`Python`](Medium/0179-largest-number/largest-number.py) |
+| 188 | [Best Time To Buy And Sell Stock Iv](Hard/0188-best-time-to-buy-and-sell-stock-iv/) | `Hard` | [`Java`](Hard/0188-best-time-to-buy-and-sell-stock-iv/best-time-to-buy-and-sell-stock-iv.java) |
 | 198 | [House Robber](Medium/0198-house-robber/) | `Medium` | [`Java`](Medium/0198-house-robber/house-robber.java) |
 | 213 | [House Robber Ii](Medium/0213-house-robber-ii/) | `Medium` | [`Java`](Medium/0213-house-robber-ii/house-robber-ii.java) |
 | 322 | [Coin Change](Medium/0322-coin-change/) | `Medium` | [`Java`](Medium/0322-coin-change/coin-change.java) |
