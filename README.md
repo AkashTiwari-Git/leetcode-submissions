@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-71-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-72-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -81,6 +81,7 @@
 | 1631 | [Path With Minimum Effort](Medium/1631-path-with-minimum-effort/) | `Medium` | [`Java`](Medium/1631-path-with-minimum-effort/path-with-minimum-effort.java) |
 | 1971 | [Find If Path Exists In Graph](Easy/1971-find-if-path-exists-in-graph/) | `Easy` | [`Java`](Easy/1971-find-if-path-exists-in-graph/find-if-path-exists-in-graph.java) |
 | 2611 | [Mice And Cheese](Medium/2611-mice-and-cheese/) | `Medium` | [`Java`](Medium/2611-mice-and-cheese/mice-and-cheese.java) |
+| 3573 | [Best Time To Buy And Sell Stock V](Medium/3573-best-time-to-buy-and-sell-stock-v/) | `Medium` | [`Java`](Medium/3573-best-time-to-buy-and-sell-stock-v/best-time-to-buy-and-sell-stock-v.java) |
 | 4067 | [Longest Subarray With Restricted Pair Sums](Medium/4067-longest-subarray-with-restricted-pair-sums/) | `Medium` | [`Java`](Medium/4067-longest-subarray-with-restricted-pair-sums/longest-subarray-with-restricted-pair-sums.java) |
 
 ---
