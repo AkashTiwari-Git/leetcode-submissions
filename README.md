@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-75-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-77-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -40,6 +40,7 @@
 | 300 | [Longest Increasing Subsequence](Medium/0300-longest-increasing-subsequence/) | `Medium` | [`Java`](Medium/0300-longest-increasing-subsequence/longest-increasing-subsequence.java) |
 | 309 | [Best Time To Buy And Sell Stock With Cooldown](Medium/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | `Medium` | [`Java`](Medium/0309-best-time-to-buy-and-sell-stock-with-cooldown/best-time-to-buy-and-sell-stock-with-cooldown.java) |
 | 322 | [Coin Change](Medium/0322-coin-change/) | `Medium` | [`Java`](Medium/0322-coin-change/coin-change.java) |
+| 368 | [Largest Divisible Subset](Medium/0368-largest-divisible-subset/) | `Medium` | [`Java`](Medium/0368-largest-divisible-subset/largest-divisible-subset.java) |
 | 399 | [Evaluate Division](Medium/0399-evaluate-division/) | `Medium` | [`Java`](Medium/0399-evaluate-division/evaluate-division.java) |
 | 402 | [Remove K Digits](Medium/0402-remove-k-digits/) | `Medium` | [`Java`](Medium/0402-remove-k-digits/remove-k-digits.java) |
 | 416 | [Partition Equal Subset Sum](Medium/0416-partition-equal-subset-sum/) | `Medium` | [`Java`](Medium/0416-partition-equal-subset-sum/partition-equal-subset-sum.java) |
@@ -51,6 +52,7 @@
 | 581 | [Shortest Unsorted Continuous Subarray](Medium/0581-shortest-unsorted-continuous-subarray/) | `Medium` | [`Java`](Medium/0581-shortest-unsorted-continuous-subarray/shortest-unsorted-continuous-subarray.java) |
 | 621 | [Task Scheduler](Medium/0621-task-scheduler/) | `Medium` | [`Java`](Medium/0621-task-scheduler/task-scheduler.java) |
 | 670 | [Maximum Swap](Medium/0670-maximum-swap/) | `Medium` | [`Java`](Medium/0670-maximum-swap/maximum-swap.java) |
+| 714 | [Best Time To Buy And Sell Stock With Transaction Fee](Medium/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | `Medium` | [`Java`](Medium/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/best-time-to-buy-and-sell-stock-with-transaction-fee.java) |
 | 721 | [Accounts Merge](Medium/0721-accounts-merge/) | `Medium` | [`Java`](Medium/0721-accounts-merge/accounts-merge.java) |
 | 733 | [Flood Fill](Easy/0733-flood-fill/) | `Easy` | [`Java`](Easy/0733-flood-fill/flood-fill.java) |
 | 743 | [Network Delay Time](Medium/0743-network-delay-time/) | `Medium` | [`Java`](Medium/0743-network-delay-time/network-delay-time.java) |
