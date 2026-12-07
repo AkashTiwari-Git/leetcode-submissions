@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-77-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-78-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -69,6 +69,7 @@
 | 931 | [Minimum Falling Path Sum](Medium/0931-minimum-falling-path-sum/) | `Medium` | [`Java`](Medium/0931-minimum-falling-path-sum/minimum-falling-path-sum.java) |
 | 994 | [Rotting Oranges](Medium/0994-rotting-oranges/) | `Medium` | [`Java`](Medium/0994-rotting-oranges/rotting-oranges.java) |
 | 1020 | [Number Of Enclaves](Medium/1020-number-of-enclaves/) | `Medium` | [`Java`](Medium/1020-number-of-enclaves/number-of-enclaves.java) |
+| 1048 | [Longest String Chain](Medium/1048-longest-string-chain/) | `Medium` | [`Java`](Medium/1048-longest-string-chain/longest-string-chain.java) |
 | 1049 | [Last Stone Weight Ii](Medium/1049-last-stone-weight-ii/) | `Medium` | [`Java`](Medium/1049-last-stone-weight-ii/last-stone-weight-ii.java) |
 | 1091 | [Shortest Path In Binary Matrix](Medium/1091-shortest-path-in-binary-matrix/) | `Medium` | [`Java`](Medium/1091-shortest-path-in-binary-matrix/shortest-path-in-binary-matrix.java) |
 | 1092 | [Shortest Common Supersequence](Hard/1092-shortest-common-supersequence/) | `Hard` | [`Java`](Hard/1092-shortest-common-supersequence/shortest-common-supersequence.java) |
