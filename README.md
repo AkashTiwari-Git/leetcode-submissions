@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-79-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-80-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -52,6 +52,7 @@
 | 581 | [Shortest Unsorted Continuous Subarray](Medium/0581-shortest-unsorted-continuous-subarray/) | `Medium` | [`Java`](Medium/0581-shortest-unsorted-continuous-subarray/shortest-unsorted-continuous-subarray.java) |
 | 621 | [Task Scheduler](Medium/0621-task-scheduler/) | `Medium` | [`Java`](Medium/0621-task-scheduler/task-scheduler.java) |
 | 670 | [Maximum Swap](Medium/0670-maximum-swap/) | `Medium` | [`Java`](Medium/0670-maximum-swap/maximum-swap.java) |
+| 673 | [Number Of Longest Increasing Subsequence](Medium/0673-number-of-longest-increasing-subsequence/) | `Medium` | [`Java`](Medium/0673-number-of-longest-increasing-subsequence/number-of-longest-increasing-subsequence.java) |
 | 714 | [Best Time To Buy And Sell Stock With Transaction Fee](Medium/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | `Medium` | [`Java`](Medium/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/best-time-to-buy-and-sell-stock-with-transaction-fee.java) |
 | 721 | [Accounts Merge](Medium/0721-accounts-merge/) | `Medium` | [`Java`](Medium/0721-accounts-merge/accounts-merge.java) |
 | 733 | [Flood Fill](Easy/0733-flood-fill/) | `Easy` | [`Java`](Easy/0733-flood-fill/flood-fill.java) |
