@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-80-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-81-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -84,6 +84,7 @@
 | 1463 | [Cherry Pickup Ii](Hard/1463-cherry-pickup-ii/) | `Hard` | [`Java`](Hard/1463-cherry-pickup-ii/cherry-pickup-ii.java) |
 | 1466 | [Reorder Routes To Make All Paths Lead To The City Zero](Medium/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | `Medium` | [`Java`](Medium/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/reorder-routes-to-make-all-paths-lead-to-the-city-zero.java) |
 | 1514 | [Path With Maximum Probability](Medium/1514-path-with-maximum-probability/) | `Medium` | [`Java`](Medium/1514-path-with-maximum-probability/path-with-maximum-probability.java) |
+| 1547 | [Minimum Cost To Cut A Stick](Hard/1547-minimum-cost-to-cut-a-stick/) | `Hard` | [`Java`](Hard/1547-minimum-cost-to-cut-a-stick/minimum-cost-to-cut-a-stick.java) |
 | 1614 | [Maximum Nesting Depth Of The Parentheses](Easy/1614-maximum-nesting-depth-of-the-parentheses/) | `Easy` | [`Java`](Easy/1614-maximum-nesting-depth-of-the-parentheses/maximum-nesting-depth-of-the-parentheses.java) |
 | 1631 | [Path With Minimum Effort](Medium/1631-path-with-minimum-effort/) | `Medium` | [`Java`](Medium/1631-path-with-minimum-effort/path-with-minimum-effort.java) |
 | 1671 | [Minimum Number Of Removals To Make Mountain Array](Hard/1671-minimum-number-of-removals-to-make-mountain-array/) | `Hard` | [`Java`](Hard/1671-minimum-number-of-removals-to-make-mountain-array/minimum-number-of-removals-to-make-mountain-array.java) |
