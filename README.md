@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-90-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-92-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -50,6 +50,7 @@
 | 399 | [Evaluate Division](Medium/0399-evaluate-division/) | `Medium` | [`Java`](Medium/0399-evaluate-division/evaluate-division.java) |
 | 402 | [Remove K Digits](Medium/0402-remove-k-digits/) | `Medium` | [`Java`](Medium/0402-remove-k-digits/remove-k-digits.java) |
 | 416 | [Partition Equal Subset Sum](Medium/0416-partition-equal-subset-sum/) | `Medium` | [`Java`](Medium/0416-partition-equal-subset-sum/partition-equal-subset-sum.java) |
+| 450 | [Delete Node In A Bst](Medium/0450-delete-node-in-a-bst/) | `Medium` | [`Java`](Medium/0450-delete-node-in-a-bst/delete-node-in-a-bst.java) |
 | 452 | [Minimum Number Of Arrows To Burst Balloons](Medium/0452-minimum-number-of-arrows-to-burst-balloons/) | `Medium` | [`Java`](Medium/0452-minimum-number-of-arrows-to-burst-balloons/minimum-number-of-arrows-to-burst-balloons.java) |
 | 494 | [Target Sum](Medium/0494-target-sum/) | `Medium` | [`Java`](Medium/0494-target-sum/target-sum.java) |
 | 509 | [Fibonacci Number](Easy/0509-fibonacci-number/) | `Easy` | [`Java`](Easy/0509-fibonacci-number/fibonacci-number.java) |
@@ -71,6 +72,7 @@
 | 802 | [Find Eventual Safe States](Medium/0802-find-eventual-safe-states/) | `Medium` | [`Java`](Medium/0802-find-eventual-safe-states/find-eventual-safe-states.java) |
 | 827 | [Making A Large Island](Hard/0827-making-a-large-island/) | `Hard` | [`Java`](Hard/0827-making-a-large-island/making-a-large-island.java) |
 | 841 | [Keys And Rooms](Medium/0841-keys-and-rooms/) | `Medium` | [`Java`](Medium/0841-keys-and-rooms/keys-and-rooms.java) |
+| 863 | [All Nodes Distance K In Binary Tree](Medium/0863-all-nodes-distance-k-in-binary-tree/) | `Medium` | [`Java`](Medium/0863-all-nodes-distance-k-in-binary-tree/all-nodes-distance-k-in-binary-tree.java) |
 | 881 | [Boats To Save People](Medium/0881-boats-to-save-people/) | `Medium` | [`Java`](Medium/0881-boats-to-save-people/boats-to-save-people.java) |
 | 886 | [Possible Bipartition](Medium/0886-possible-bipartition/) | `Medium` | [`Java`](Medium/0886-possible-bipartition/possible-bipartition.java) |
 | 931 | [Minimum Falling Path Sum](Medium/0931-minimum-falling-path-sum/) | `Medium` | [`Java`](Medium/0931-minimum-falling-path-sum/minimum-falling-path-sum.java) |
