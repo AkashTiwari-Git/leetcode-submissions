@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-93-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-94-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -58,6 +58,7 @@
 | 542 | [01 Matrix](Medium/0542-01-matrix/) | `Medium` | [`Java`](Medium/0542-01-matrix/01-matrix.java) |
 | 581 | [Shortest Unsorted Continuous Subarray](Medium/0581-shortest-unsorted-continuous-subarray/) | `Medium` | [`Java`](Medium/0581-shortest-unsorted-continuous-subarray/shortest-unsorted-continuous-subarray.java) |
 | 621 | [Task Scheduler](Medium/0621-task-scheduler/) | `Medium` | [`Java`](Medium/0621-task-scheduler/task-scheduler.java) |
+| 662 | [Maximum Width Of Binary Tree](Medium/0662-maximum-width-of-binary-tree/) | `Medium` | [`Java`](Medium/0662-maximum-width-of-binary-tree/maximum-width-of-binary-tree.java) |
 | 670 | [Maximum Swap](Medium/0670-maximum-swap/) | `Medium` | [`Java`](Medium/0670-maximum-swap/maximum-swap.java) |
 | 673 | [Number Of Longest Increasing Subsequence](Medium/0673-number-of-longest-increasing-subsequence/) | `Medium` | [`Java`](Medium/0673-number-of-longest-increasing-subsequence/number-of-longest-increasing-subsequence.java) |
 | 714 | [Best Time To Buy And Sell Stock With Transaction Fee](Medium/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | `Medium` | [`Java`](Medium/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/best-time-to-buy-and-sell-stock-with-transaction-fee.java) |
