@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-94-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-95-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -37,6 +37,7 @@
 | 132 | [Palindrome Partitioning Ii](Hard/0132-palindrome-partitioning-ii/) | `Hard` | [`Java`](Hard/0132-palindrome-partitioning-ii/palindrome-partitioning-ii.java) |
 | 134 | [Gas Station](Medium/0134-gas-station/) | `Medium` | [`Java`](Medium/0134-gas-station/gas-station.java) |
 | 139 | [Word Break](Medium/0139-word-break/) | `Medium` | [`Java`](Medium/0139-word-break/word-break.java) |
+| 173 | [Binary Search Tree Iterator](Medium/0173-binary-search-tree-iterator/) | `Medium` | [`Java`](Medium/0173-binary-search-tree-iterator/binary-search-tree-iterator.java) |
 | 179 | [Largest Number](Medium/0179-largest-number/) | `Medium` | [`Python`](Medium/0179-largest-number/largest-number.py) |
 | 188 | [Best Time To Buy And Sell Stock Iv](Hard/0188-best-time-to-buy-and-sell-stock-iv/) | `Hard` | [`Java`](Hard/0188-best-time-to-buy-and-sell-stock-iv/best-time-to-buy-and-sell-stock-iv.java) |
 | 198 | [House Robber](Medium/0198-house-robber/) | `Medium` | [`Java`](Medium/0198-house-robber/house-robber.java) |
