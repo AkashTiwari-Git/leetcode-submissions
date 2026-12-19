@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-95-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-96-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -62,6 +62,7 @@
 | 662 | [Maximum Width Of Binary Tree](Medium/0662-maximum-width-of-binary-tree/) | `Medium` | [`Java`](Medium/0662-maximum-width-of-binary-tree/maximum-width-of-binary-tree.java) |
 | 670 | [Maximum Swap](Medium/0670-maximum-swap/) | `Medium` | [`Java`](Medium/0670-maximum-swap/maximum-swap.java) |
 | 673 | [Number Of Longest Increasing Subsequence](Medium/0673-number-of-longest-increasing-subsequence/) | `Medium` | [`Java`](Medium/0673-number-of-longest-increasing-subsequence/number-of-longest-increasing-subsequence.java) |
+| 701 | [Insert Into A Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) | `Medium` | [`Java`](Medium/0701-insert-into-a-binary-search-tree/insert-into-a-binary-search-tree.java) |
 | 714 | [Best Time To Buy And Sell Stock With Transaction Fee](Medium/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | `Medium` | [`Java`](Medium/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/best-time-to-buy-and-sell-stock-with-transaction-fee.java) |
 | 721 | [Accounts Merge](Medium/0721-accounts-merge/) | `Medium` | [`Java`](Medium/0721-accounts-merge/accounts-merge.java) |
 | 733 | [Flood Fill](Easy/0733-flood-fill/) | `Easy` | [`Java`](Easy/0733-flood-fill/flood-fill.java) |
