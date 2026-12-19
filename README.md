@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-98-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-99-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -60,6 +60,7 @@
 | 542 | [01 Matrix](Medium/0542-01-matrix/) | `Medium` | [`Java`](Medium/0542-01-matrix/01-matrix.java) |
 | 581 | [Shortest Unsorted Continuous Subarray](Medium/0581-shortest-unsorted-continuous-subarray/) | `Medium` | [`Java`](Medium/0581-shortest-unsorted-continuous-subarray/shortest-unsorted-continuous-subarray.java) |
 | 621 | [Task Scheduler](Medium/0621-task-scheduler/) | `Medium` | [`Java`](Medium/0621-task-scheduler/task-scheduler.java) |
+| 653 | [Two Sum Iv Input Is A Bst](Easy/0653-two-sum-iv-input-is-a-bst/) | `Easy` | [`Java`](Easy/0653-two-sum-iv-input-is-a-bst/two-sum-iv-input-is-a-bst.java) |
 | 662 | [Maximum Width Of Binary Tree](Medium/0662-maximum-width-of-binary-tree/) | `Medium` | [`Java`](Medium/0662-maximum-width-of-binary-tree/maximum-width-of-binary-tree.java) |
 | 669 | [Trim A Binary Search Tree](Medium/0669-trim-a-binary-search-tree/) | `Medium` | [`Java`](Medium/0669-trim-a-binary-search-tree/trim-a-binary-search-tree.java) |
 | 670 | [Maximum Swap](Medium/0670-maximum-swap/) | `Medium` | [`Java`](Medium/0670-maximum-swap/maximum-swap.java) |
