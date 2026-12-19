@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-97-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-98-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -61,6 +61,7 @@
 | 581 | [Shortest Unsorted Continuous Subarray](Medium/0581-shortest-unsorted-continuous-subarray/) | `Medium` | [`Java`](Medium/0581-shortest-unsorted-continuous-subarray/shortest-unsorted-continuous-subarray.java) |
 | 621 | [Task Scheduler](Medium/0621-task-scheduler/) | `Medium` | [`Java`](Medium/0621-task-scheduler/task-scheduler.java) |
 | 662 | [Maximum Width Of Binary Tree](Medium/0662-maximum-width-of-binary-tree/) | `Medium` | [`Java`](Medium/0662-maximum-width-of-binary-tree/maximum-width-of-binary-tree.java) |
+| 669 | [Trim A Binary Search Tree](Medium/0669-trim-a-binary-search-tree/) | `Medium` | [`Java`](Medium/0669-trim-a-binary-search-tree/trim-a-binary-search-tree.java) |
 | 670 | [Maximum Swap](Medium/0670-maximum-swap/) | `Medium` | [`Java`](Medium/0670-maximum-swap/maximum-swap.java) |
 | 673 | [Number Of Longest Increasing Subsequence](Medium/0673-number-of-longest-increasing-subsequence/) | `Medium` | [`Java`](Medium/0673-number-of-longest-increasing-subsequence/number-of-longest-increasing-subsequence.java) |
 | 701 | [Insert Into A Binary Search Tree](Medium/0701-insert-into-a-binary-search-tree/) | `Medium` | [`Java`](Medium/0701-insert-into-a-binary-search-tree/insert-into-a-binary-search-tree.java) |
