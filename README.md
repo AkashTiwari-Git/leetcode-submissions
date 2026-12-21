@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/AkashTiwari-Git/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-103-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-105-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -42,6 +42,7 @@
 | 188 | [Best Time To Buy And Sell Stock Iv](Hard/0188-best-time-to-buy-and-sell-stock-iv/) | `Hard` | [`Java`](Hard/0188-best-time-to-buy-and-sell-stock-iv/best-time-to-buy-and-sell-stock-iv.java) |
 | 198 | [House Robber](Medium/0198-house-robber/) | `Medium` | [`Java`](Medium/0198-house-robber/house-robber.java) |
 | 213 | [House Robber Ii](Medium/0213-house-robber-ii/) | `Medium` | [`Java`](Medium/0213-house-robber-ii/house-robber-ii.java) |
+| 279 | [Perfect Squares](Medium/0279-perfect-squares/) | `Medium` | [`Java`](Medium/0279-perfect-squares/perfect-squares.java) |
 | 300 | [Longest Increasing Subsequence](Medium/0300-longest-increasing-subsequence/) | `Medium` | [`Java`](Medium/0300-longest-increasing-subsequence/longest-increasing-subsequence.java) |
 | 309 | [Best Time To Buy And Sell Stock With Cooldown](Medium/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | `Medium` | [`Java`](Medium/0309-best-time-to-buy-and-sell-stock-with-cooldown/best-time-to-buy-and-sell-stock-with-cooldown.java) |
 | 312 | [Burst Balloons](Hard/0312-burst-balloons/) | `Hard` | [`Java`](Hard/0312-burst-balloons/burst-balloons.java) |
@@ -99,6 +100,7 @@
 | 1277 | [Count Square Submatrices With All Ones](Medium/1277-count-square-submatrices-with-all-ones/) | `Medium` | [`Java`](Medium/1277-count-square-submatrices-with-all-ones/count-square-submatrices-with-all-ones.java) |
 | 1319 | [Number Of Operations To Make Network Connected](Medium/1319-number-of-operations-to-make-network-connected/) | `Medium` | [`Java`](Medium/1319-number-of-operations-to-make-network-connected/number-of-operations-to-make-network-connected.java) |
 | 1334 | [Find The City With The Smallest Number Of Neighbors At A Threshold Distance](Medium/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | `Medium` | [`Java`](Medium/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance.java) |
+| 1382 | [Balance A Binary Search Tree](Medium/1382-balance-a-binary-search-tree/) | `Medium` | [`Java`](Medium/1382-balance-a-binary-search-tree/balance-a-binary-search-tree.java) |
 | 1405 | [Longest Happy String](Medium/1405-longest-happy-string/) | `Medium` | [`Java`](Medium/1405-longest-happy-string/longest-happy-string.java) |
 | 1448 | [Count Good Nodes In Binary Tree](Medium/1448-count-good-nodes-in-binary-tree/) | `Medium` | [`Java`](Medium/1448-count-good-nodes-in-binary-tree/count-good-nodes-in-binary-tree.java) |
 | 1462 | [Course Schedule Iv](Medium/1462-course-schedule-iv/) | `Medium` | [`Java`](Medium/1462-course-schedule-iv/course-schedule-iv.java) |
